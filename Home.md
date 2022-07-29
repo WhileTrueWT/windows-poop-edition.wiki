@@ -1,0 +1,1 @@
+Welcome to the Windows Poop Edition wiki. This is where the Windows PE "API" (ie. the global functions provided by the system etc.) will be documented.
